@@ -1,0 +1,10 @@
+try:
+  number1 = int(input())
+  number2 = int(input())
+  result = number1+number2
+  print(result)
+
+except ValueError:
+  print("Нельзя использовать буквы или числа с плавающей точкой.")
+
+
